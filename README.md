@@ -26,7 +26,7 @@ Competitive Programmer • Problem Solver • Full Stack Web Developer
   - Frontend Engineering
   - Performance Optimization
 - 🎯 Currently focused on building polished projects alongside CP
-- 🎓 Final Year B.Tech CSE @ **IIIT Bhagalpur**
+- 🎓 B.Tech CSE @ **IIIT Bhagalpur**
 - 📧 Email: **tripathiaman0709@gmail.com**
 
 ---
