@@ -192,13 +192,6 @@ Custom implementation of arbitrary precision arithmetic in C++ supporting operat
 
 ---
 
-# 📄 Resume
-
-🔗 Resume Link:
-https://drive.google.com/file/d/1ab2pwSmL3JsiuaCw7jeKrl_9hQ97pJos/view?usp=sharing
-
----
-
 <h3 align="center">
 ⭐ Feel free to explore my repositories and connect with me!
 </h3>
