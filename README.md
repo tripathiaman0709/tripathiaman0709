@@ -5,7 +5,7 @@ Competitive Programmer • Problem Solver • Full Stack Web Developer
 </h3>
 
 <p align="center">
-  Final Year CSE Undergraduate at IIIT Bhagalpur <br/>
+  CSE Undergraduate at IIIT Bhagalpur <br/>
   Passionate about Algorithms, High Performance Systems, and Building Modern Web Applications
 </p>
 
@@ -35,9 +35,9 @@ Competitive Programmer • Problem Solver • Full Stack Web Developer
 
 - 🟣 **ICPC 2025 Amritapuri Regionalist**
 - ♟️ **Meta Hacker Cup 2025 — Global Rank 101**
-- ⭐ **CodeChef 5★ (2005)** — Top 1%
-- 🟩 **LeetCode Guardian (2305)** — Top 0.5%
-- 🔵 **Codeforces Expert (1791)** — Top 1%
+- ⭐ **CodeChef 5★ (2129)** — Top 1%
+- 🟩 **LeetCode Guardian (2423)** — Top 0.5%
+- 🔵 **Codeforces Expert (1875)** — Top 1%
 - 🟢 **HackerRank 6★ DSA & 5★ C++**
 - 🥇 Global Rank **7 / 48,000** — CodeChef Starters 173
 - 🥈 Global Rank **21 / 32,000** — LeetCode Weekly 465
@@ -64,10 +64,6 @@ Competitive Programmer • Problem Solver • Full Stack Web Developer
 
 <a href="https://www.hackerrank.com/profile/tripathiaman0709" target="_blank">
   <img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/hackerrank.svg" height="35" width="45"/>
-</a>
-
-<a href="https://www.linkedin.com/in/aman-tripathi-a3abb4290/" target="_blank">
-  <img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" height="35" width="45"/>
 </a>
 
 </p>
